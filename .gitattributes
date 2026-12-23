@@ -1,0 +1,2 @@
+# 一律用 LF 換行:腳本帶 CR 的話,在 Linux 上無法執行
+* text=auto eol=lf
